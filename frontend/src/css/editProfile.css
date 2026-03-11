@@ -1,0 +1,119 @@
+.edit-profile-card {
+    background-color: #2a2c2f;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    margin-bottom: 30px;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 100px;
+}
+
+.edit-profile-item {
+    font-size: 20px;
+}
+.upload-profile-picture-btn {
+    margin-top: 10px;
+}
+
+.edit-profile-right {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    max-width: 300px;
+}
+
+.edit-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.edit-form input {
+    border-radius: 5px;
+    border: none;
+    height: 25px;
+    font-size: 20px;
+    max-width: 300px;
+}
+
+select {
+    font-size: 18px;
+}
+
+label {
+    font-weight: 450;
+    font-size: 22px;
+    padding-top: 5px;
+}
+
+.edit-pfp-buttons {
+    display: flex;
+    flex-direction: column;
+}
+
+.pfp-submit-btn {
+    margin-top: 10px;
+}
+
+button {
+    margin-top: 10px;
+    font-size: 20px !important;
+}
+
+.pfp-remove-btn {
+    margin-bottom: 10px;
+    background-color: red !important;
+}
+
+.toggle-switch {
+    top: 14px;
+    margin-left: 10px;
+}
+
+.profile-upload-container {
+    max-width: 200px;
+}
+
+.error-message {
+    max-width: 300px;
+}
+
+.max-range-slider {
+    max-width: 300px;
+}
+
+.value-slider-input {
+    margin-left: 5px;
+    width: 45px;
+    border: 1px solid #d1d5db;
+    border-radius: 0.375rem;
+    text-align: center;
+    transition: border-color 0.15s ease;
+}
+
+.value-slider-input:focus {
+    border-color: #3b82f6;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.3);
+}
+
+@media (max-width: 700px) {
+    .edit-profile-card {
+        display: flex;
+        flex-direction: column;
+        /*grid-template-columns: 1fr;*/
+    }
+    .edit-profile-picture {
+        justify-self: center;
+    }
+
+    .value-slider-input {
+        width: 35px;
+    }
+
+    /*.edit-form input {*/
+    /*    width: 300px;*/
+    /*}*/
+}

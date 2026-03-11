@@ -1,0 +1,43 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    height: 60px;
+    background-color: rgba(33, 33, 33, 0);
+    /*background-color: #212121;*/
+    /*box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);*/
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+
+.menu-toggle {
+    position: relative;
+    background-color: #1d1e20;
+    border: none;
+    border-radius: 5px;
+    font-size: 35px;
+    cursor: pointer;
+    color: white;
+    align-items: center;
+    transition: all 0.1s ease;
+    padding-top: 2px;
+    padding-left: 7px;
+    padding-right: 7px;
+}
+
+.menu-toggle:hover {
+    background-color: #4d4d4d;
+}
+
+.notification-indicator {
+    position: absolute;
+    /*top: px;*/
+    right: 4px;
+    width: 14px;
+    height: 14px;
+    background-color: #ff6b35;
+    border-radius: 50%;
+}

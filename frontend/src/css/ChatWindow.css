@@ -1,0 +1,90 @@
+.chat-window {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    flex: 1;
+}
+
+.chat-header {
+    padding: 12px 16px;
+    border-bottom: 1px solid #e0e0e0;
+    background-color: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.chat-partner {
+    display: flex;
+    align-items: center;
+}
+
+.partner-info {
+    margin-left: 12px;
+}
+
+.partner-info h3 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.typing-indicator {
+    margin-left: 5px;
+    font-size: 12px;
+    color: #4caf50;
+    animation: blink 1.5s infinite;
+}
+
+@keyframes blink {
+    0% { opacity: 0.5; }
+    50% { opacity: 1; }
+    100% { opacity: 0.5; }
+}
+
+.chat-window-empty {
+    border-top-right-radius: 8px;
+    border-bottom-right-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    flex: 1;
+    background-color: #f5f5f5;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 20px;
+    max-width: 300px;
+}
+
+.empty-icon {
+    font-size: 48px;
+    margin-bottom: 16px;
+}
+
+.empty-state h3 {
+    font-size: 20px;
+    font-weight: 500;
+    margin: 0 0 8px;
+}
+
+.empty-state p {
+    margin: 0;
+    color: #757575;
+    font-size: 14px;
+}
+
+.chat-window-loading, .chat-window-error {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    flex: 1;
+    color: #757575;
+}
+
+.chat-window-error {
+    color: #f44336;
+}
